@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.bg{
+    margin: 10px;
+    padding: 50px;
+    height: 400px;
+    color: wheat;
+    text-align: center;
+    font-size: 80px;   
+    text-shadow: 10px 10px 50px;
+    background-image: url(https://images.ctfassets.net/hrltx12pl8hq/4f6DfV5DbqaQUSw0uo0mWi/6fbcf889bdef65c5b92ffee86b13fc44/shutterstock_376532611.jpg?fit=fill&w=600&h=400);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    line-height: 400px;
+}         
+
+p{
+    margin: 10px;
+    padding: 10px;
+    text-align: justify;
+    color:rgb(62, 105, 105);
+    background-color: #e8f8f5;
+
+}

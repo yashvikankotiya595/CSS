@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+
+.section{
+    width: 100%;
+    background-image: url(https://www.cdmi.in/assets/front/images/about_img_bg.webp) ;
+    display: inline-block;
+}
+
+.container {
+    width: 1140px;
+    margin: auto;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.photo_section {
+    width: 50%;
+    float: left;
+}
+
+.text1 {
+    color: #003366;
+    font-size: 60px;
+    text-shadow: 5px 5px 6px #ffBC06;
+    float: left;
+}
+
+.text2 {
+    color: #003366;
+    font-size: 60px;
+    text-shadow: 5px 5px 6px #ffBC06;
+    float: right;
+}
+
+.img img {
+    width: 100%;
+    border-radius: 15px;
+    border: 10px double #ffBC06;
+}
+
+.about_us {
+    width: 50%;
+    float: left;
+}
+
+.heading {
+    padding: 8%;
+}
+
+span {
+    margin: 0 0 20px;
+    padding: 0 0 0 30px;
+    color: black;
+    font-family: Robot, sans-serif;
+}
+
+.text3 {
+    margin-top: 20px;
+    padding: 0 0 0 30px;
+    font-size: 28px;
+    font-family: Robot, sans-serif;
+    font-weight: 550;
+}
+
+.par {
+    margin-top: 20px;
+    padding: 0 0 0 30px;
+    font-family: Robot, sans-serif;
+    color: #888888;
+    text-align: justify;
+}
+
+
+.btn1{
+    display: inline-block;
+    padding-left: 30px;
+}
+
+.btn2{
+    float: right;
+    padding-right: 160px;
+}
+
+.btn2 a,
+.btn1 a {
+    padding: 12px 30px;
+    margin-top: 20px;
+    border: none;
+    background-color: #ffBC06;
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.box{
+    padding: 30px 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.data{
+    width: calc(33.33% - 22px);
+    float: left;
+    border: 1px solid #ffBC06;
+    border-radius: 10px;
+    height: 100px;
+    margin: 10px;
+    font-weight: 500
+}     
+
+.data span{
+    margin: 0 0 8px;
+    padding: 10px 0 0 18px;
+    font-size: 30px;
+    font-family: Roboto, sans-serif;
+    float: left;
+    font-weight: 500;
+}
+
+.data p{
+    color: #888888;
+    font-size: 16px;
+    padding: 10px 0 0 0 ;
+    font-family: Roboto, sans-serif;
+}
+
+
+
+

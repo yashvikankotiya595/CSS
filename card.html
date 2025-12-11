@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Animated Visiting Card</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #f0f0f0;
+        font-family: sans-serif;
+      }
+
+      .card-container {
+        position: relative;
+        width: 320px;
+        height: 200px;
+      }
+
+      .visiting-card {
+        width: 100%;
+        height: 100%;
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        padding: 20px;
+        box-sizing: border-box;
+        position: relative;
+        z-index: 2;
+      }
+
+      .visiting-card h2 {
+        margin: 0;
+        color: #333;
+      }
+
+      .visiting-card p {
+        margin: 8px 0;
+        color: #666;
+      }
+
+      .border-animation {
+        position: absolute;
+        top: -5px;
+        left: -5px;
+        right: -5px;
+        bottom: -5px;
+        border: 2px dotted red;
+        border-radius: 20px;
+        z-index: 1;
+        pointer-events: none;
+        /* Remove below line if no rotation needed */
+        animation: rotateBorder 5s linear infinite;
+      }
+
+      background-image: repeating-conic-gradient(
+        yellow 0deg 10deg,
+        green 10deg 20deg,
+        blue 20deg 30deg,
+        orange 30deg 40deg,
+        red 40deg 50deg,
+        violet 50deg 60deg
+      );
+
+      /* Remove the below pseudo element */
+      .border-animation::before {
+        display: none;
+      }
+
+      @keyframes rotateBorder {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card-container">
+      <div class="border-animation"></div>
+      <div class="visiting-card">
+        <h2>Yashvi Kankotiya</h2>
+        <p>📞 +91 98765 43210</p>
+        <p>✉️ yashvi@example.com</p>
+      </div>
+    </div>
+  </body>
+</html>
+

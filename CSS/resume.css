@@ -1,0 +1,43 @@
+h2{
+    color: rgb(165, 101, 161);
+    text-shadow: 3px 3px 15px;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 900;
+    font-size: 25px;
+    
+}
+
+p{
+    color:rgb(165, 101, 161);
+    text-transform: capitalize;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;    
+    font-size: 17px;
+}
+
+b{
+    color: rgb(165, 101, 161);
+    text-transform: capitalize;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+}
+
+a{
+    color: rgb(126, 64, 122);
+}
+
+dd{
+    color: rgb(126, 33, 120);
+    font-family:'Times New Roman', Times, serif;
+    font-size: large;
+}
+
+li{
+    color:rgb(79, 78, 80);
+}
+
+
+dl{
+    border: 1px solid rgb(79, 78, 80);
+}
+

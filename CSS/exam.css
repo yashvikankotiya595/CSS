@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    margin: 15px;
+    padding: 5px;
+    color: darkblue;
+    text-align: center;
+    text-shadow: 7px 7px 20px;
+}
+
+h2{
+    margin: 15px;
+    padding: 5px;
+    color: rgb(27, 27, 131);
+    text-align: center;
+    text-shadow: 5px 5px 30px;
+}
+
+tr{
+    color: 	rgb(62, 62, 116);
+}
+
+h3{
+    margin: 0;
+    padding: 50px;
+    height: 300px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz2Knd4usevOPfXN1wQrvQjEmUPDQPVtbK9g&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    line-height: 400px;
+}
+
+table{
+    margin:10px;
+}
+
+.btn{
+    margin-top: 10px;
+    color: darkblue;
+}

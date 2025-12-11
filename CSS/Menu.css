@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+ul li{
+    float: left;
+}
+
+ul li a{
+    padding: 10px 20px;
+    background-color: rgb(37, 83, 85);
+    color: white;
+    display: block;
+    margin-left: 5px;
+    margin-right: 10px;
+}
+
+ul ul li{
+    float: none;
+    position: relative;
+}
+
+ul ul{
+    display: none;
+    position: absolute;
+}
+
+ul li:hover > ul{
+    display: block;     
+}
+
+ul li a:hover{
+    color: #ffBC06;
+    background-color: darkgray;
+}
+
+ul ul ul{
+    position: absolute;
+    left: 100%; 
+    top: 0;
+}
+
+ul ul ul ul ul{
+    position: absolute;
+    left: -100%;
+}

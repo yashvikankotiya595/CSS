@@ -1,0 +1,39 @@
+h1{
+    color: darkgreen;
+    text-align: center;
+
+    text-decoration: underline;
+    text-decoration-color: green;
+    text-decoration-style: dotted;
+
+    text-transform: capitalize;
+    
+    text-shadow: 2px 2px 30px;
+    
+}
+
+p{
+    color:peru;
+    text-align: justify;
+
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight: lighter;
+    font-style: normal;
+    font-variant: normal;
+}
+
+img{
+    height: 150px;
+    width: 40%;
+
+    border-style: solid;
+    border-width: 1px;
+    border-color: lightslategray;
+    /* border: 1px solid lightslategray; */
+    border-radius: 20px 20px 20px 20px;
+    border-top: 1px solid pink;
+
+}
+
+        

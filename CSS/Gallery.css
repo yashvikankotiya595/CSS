@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.w-100{
+    width: 100%;
+}
+
+.w-33{
+    width: 33.33%;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 8pc rgb(0 0 0 / 50%);
+}
+
+.img img{
+
+    width: 100%;
+    display: block;
+}
+
+.text h4{
+    font-size: 20px;
+    padding: 15px;
+}
+
+
+
+
+
+.w100{
+    width: 100%;
+}
+
+.w33{
+    background-color: pink;
+    width: 33.33%;
+    overflow: hidden;    
+}
+
+.wimg img{
+    width: 100%;
+    display: block;
+}
+
+.wtext h4{
+    font-size: 20px;
+    padding: 10px;
+}
